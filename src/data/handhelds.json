@@ -1,0 +1,477 @@
+[
+  {
+    "id": "retroid-pocket-g2",
+    "name": "Retroid Pocket G2",
+    "brand": "Retroid",
+    "colorway": "Negra",
+    "condition": "Completamente nueva.",
+    "priceMxn": 4500,
+    "quickSaleFloorMxn": 4000,
+    "availability": "Disponible",
+    "tier": "La mas potente",
+    "image": {
+      "src": "/images/retroid-pocket-g2.jpg",
+      "alt": "Retroid Pocket G2 color negro"
+    },
+    "included": ["Protector de pantalla", "Grip", "Case"],
+    "highlights": [
+      "Pantalla AMOLED de 5.5 pulgadas",
+      "Android 15 con Wi-Fi 6 y Bluetooth 5.4",
+      "Potencia moderna para PS2, GameCube, PSP y Dreamcast"
+    ],
+    "capabilities": "Para quien quiere una portatil moderna, comoda y lista para brincar de los clasicos de 16 bits a juegos mas pesados de la era PS2 y GameCube.",
+    "nostalgiaGames": [
+      {
+        "title": "Need for Speed: Underground 2",
+        "system": "PlayStation 2",
+        "note": "La vibra de coches tuneados, neon y tardes de secundaria."
+      },
+      {
+        "title": "The Legend of Zelda: The Wind Waker",
+        "system": "GameCube",
+        "note": "Aventura grande con look cartoon que envejecio increible."
+      },
+      {
+        "title": "Tony Hawk's Underground",
+        "system": "PlayStation 2",
+        "note": "Perfecto para revivir combos imposibles y soundtrack dosmilero."
+      }
+    ],
+    "specs": {
+      "screen": "5.5\" AMOLED, 1920x1080, 60 Hz",
+      "chipset": "Qualcomm Snapdragon G2 Gen 2",
+      "ram": "8 GB LPDDR5x",
+      "storage": "128 GB UFS 3.1 + microSD",
+      "battery": "5000 mAh",
+      "os": "Android 15"
+    },
+    "review": {
+      "label": "Review de Retroid Pocket G2",
+      "url": "https://www.youtube.com/results?search_query=Retroid+Pocket+G2+review"
+    },
+    "sources": [
+      "https://www.goretroid.com/en-fr/products/retroid-pocket-g2-handheld",
+      "https://retrohandhelds.gg/retroid-pocket-g2-review/"
+    ]
+  },
+  {
+    "id": "retroid-pocket-5",
+    "name": "Retroid Pocket 5",
+    "brand": "Retroid",
+    "colorway": "Negra, modificada con estetica GameCube",
+    "condition": "Excelente estado",
+    "priceMxn": 3400,
+    "quickSaleFloorMxn": 3000,
+    "availability": "Disponible",
+    "tier": "Android potente",
+    "image": {
+      "src": "/images/retroid-pocket-5.jpg",
+      "alt": "Retroid Pocket 5 negra"
+    },
+    "included": ["Protector de pantalla", "Case", "Grip"],
+    "highlights": [
+      "Pantalla AMOLED de 5.5 pulgadas",
+      "Muy buena para PSP, Dreamcast, GameCube y PS2",
+      "Android, Wi-Fi 6, Bluetooth 5.1 y salida de video por USB-C"
+    ],
+    "capabilities": "La opcion mas balanceada si quieres algo compacto pero suficientemente fuerte para recordar la generacion de Play 2, GameCube y PSP sin cargar algo enorme.",
+    "nostalgiaGames": [
+      {
+        "title": "Super Mario Sunshine",
+        "system": "GameCube",
+        "note": "Para quienes asocian GameCube con controles morados y vacaciones raras en Delfino."
+      },
+      {
+        "title": "God of War: Chains of Olympus",
+        "system": "PSP",
+        "note": "Accion portatil de la epoca en que el PSP se sentia futurista."
+      },
+      {
+        "title": "Marvel vs. Capcom 2",
+        "system": "Dreamcast",
+        "note": "Caos de arcade perfecto para partidas rapidas."
+      }
+    ],
+    "specs": {
+      "screen": "5.5\" AMOLED, 1920x1080, 60 Hz",
+      "chipset": "Snapdragon 865",
+      "ram": "8 GB LPDDR4x",
+      "storage": "128 GB UFS 3.1 + microSD",
+      "battery": "5000 mAh",
+      "os": "Android 13"
+    },
+    "review": {
+      "label": "Review de Retroid Pocket 5",
+      "url": "https://www.youtube.com/results?search_query=Retroid+Pocket+5+review+Retro+Game+Corps"
+    },
+    "sources": ["https://www.goretroid.com/products/retroid-pocket-5-handheld"]
+  },
+  {
+    "id": "retroid-pocket-mini-v2",
+    "name": "Retroid Pocket Mini V2",
+    "brand": "Retroid",
+    "colorway": "Roja con negro",
+    "condition": "Excelente estado",
+    "priceMxn": 3300,
+    "quickSaleFloorMxn": 2900,
+    "availability": "Disponible",
+    "tier": "Compacta premium",
+    "image": {
+      "src": "https://www.goretroid.com/cdn/shop/files/1_0a16ff81-5144-4635-8efb-f1ab541e4a14_300x300.jpg?v=1746701824",
+      "alt": "Retroid Pocket Mini V2"
+    },
+    "included": ["Grip TPU", "Protector de pantalla", "Case oficial"],
+    "highlights": [
+      "Pantalla AMOLED de 3.92 pulgadas",
+      "Formato compacto con potencia de Snapdragon 865",
+      "Ideal para sistemas 4:3 como PS1, Dreamcast, N64 y muchos juegos de PS2/GameCube"
+    ],
+    "capabilities": "Se siente como una mini consola premium: pequena, poderosa y especialmente buena para juegos que originalmente se veian mejor en pantallas 4:3.",
+    "nostalgiaGames": [
+      {
+        "title": "Crash Bandicoot 3: Warped",
+        "system": "PlayStation",
+        "note": "Ese tipo de juego que todos vimos en una tele CRT."
+      },
+      {
+        "title": "Paper Mario",
+        "system": "Nintendo 64",
+        "note": "RPG ligero, colorido y muy de tarde de renta de juegos."
+      },
+      {
+        "title": "Crazy Taxi",
+        "system": "Dreamcast",
+        "note": "Arcade puro, directo y con energia de los 2000."
+      }
+    ],
+    "specs": {
+      "screen": "3.92\" AMOLED, 1240x1080, 60 Hz",
+      "chipset": "Snapdragon 865",
+      "ram": "6 GB LPDDR4x",
+      "storage": "128 GB UFS 3.1 + microSD",
+      "battery": "4000 mAh",
+      "os": "Android 13"
+    },
+    "review": {
+      "label": "Review de Retroid Pocket Mini V2",
+      "url": "https://www.youtube.com/results?search_query=Retroid+Pocket+Mini+V2+review"
+    },
+    "sources": ["https://www.goretroid.com/en-gb/products/retroid-pocket-mini-v2-handheld"]
+  },
+  {
+    "id": "miyoo-mini-v4",
+    "name": "Miyoo Mini V4",
+    "brand": "Miyoo",
+    "colorway": "Retro Pocket DMG",
+    "condition": "Excelente estado",
+    "priceMxn": 1200,
+    "quickSaleFloorMxn": 2000,
+    "availability": "Disponible",
+    "tier": "Mini clasica",
+    "image": {
+      "src": "/images/miyoo-mini-v4.jpg",
+      "alt": "Miyoo Mini V4 estilo retro gris"
+    },
+    "included": [
+      "Case oficial",
+      "Protector de pantalla",
+      "Case magnetico impreso en 3D"
+    ],
+    "highlights": [
+      "Formato ultra compacto",
+      "Excelente para Game Boy, Game Boy Color, GBA, NES, SNES y PS1",
+      "Muy querida por la comunidad retro"
+    ],
+    "capabilities": "La mas nostalgica del grupo: pequena, directa y perfecta para juegos de portatil de los 90s sin distracciones.",
+    "nostalgiaGames": [
+      {
+        "title": "Pokemon Crystal",
+        "system": "Game Boy Color",
+        "note": "La vibra de cambiar pilas, cable link y patio de escuela."
+      },
+      {
+        "title": "The Legend of Zelda: Link's Awakening DX",
+        "system": "Game Boy Color",
+        "note": "Aventura compacta con mucha personalidad."
+      },
+      {
+        "title": "Final Fantasy Tactics Advance",
+        "system": "Game Boy Advance",
+        "note": "Para quienes pasaban horas subiendo jobs en recreos largos."
+      }
+    ],
+    "specs": {
+      "screen": "2.8\" IPS, 640x480",
+      "chipset": "ARM Cortex-A7 dual-core 1.2 GHz",
+      "ram": "128 MB",
+      "storage": "microSD",
+      "battery": "2000 mAh",
+      "os": "Linux"
+    },
+    "review": {
+      "label": "Review de Miyoo Mini V4",
+      "url": "https://www.youtube.com/results?search_query=Miyoo+Mini+V4+review"
+    },
+    "sources": ["https://officialmiyoomini.com/product/miyoo-mini-v4-retro-grey/"]
+  },
+  {
+    "id": "gkd-pixel-1-green",
+    "name": "GKD Pixel 1",
+    "brand": "GKD",
+    "colorway": "Verde",
+    "condition": "Excelente estado",
+    "priceMxn": 1400,
+    "quickSaleFloorMxn": 1700,
+    "availability": "Disponible",
+    "tier": "Micro metalica",
+    "image": {
+      "src": "/images/gkd-pixel-v1.webp",
+      "alt": "GKD Pixel 1 verde"
+    },
+    "included": ["Protector de pantalla", "Shell TPU"],
+    "highlights": [
+      "Cuerpo metalico compacto",
+      "Pantalla 4:3 de 2.31 pulgadas",
+      "Perfecta para juegos rapidos de Game Boy, GBA, SNES y PS1"
+    ],
+    "capabilities": "Una pieza de coleccion pequena y solida; se siente mas como gadget premium que como consola barata.",
+    "nostalgiaGames": [
+      {
+        "title": "Metal Slug X",
+        "system": "Neo Geo / Arcade",
+        "note": "Accion rapida para partidas de cinco minutos."
+      },
+      {
+        "title": "Castlevania: Aria of Sorrow",
+        "system": "Game Boy Advance",
+        "note": "Uno de esos GBA que envejecieron perfecto."
+      },
+      {
+        "title": "Tekken 3",
+        "system": "PlayStation",
+        "note": "El clasico de retas cuando alguien tenia multitap o memoria llena."
+      }
+    ],
+    "specs": {
+      "screen": "2.31\" IPS, 320x240",
+      "chipset": "Ingenic X1830",
+      "ram": "128 MB DDR2",
+      "storage": "microSD",
+      "battery": "1300 mAh",
+      "os": "Linux / MinUI compatible"
+    },
+    "review": {
+      "label": "Review de GKD Pixel 1",
+      "url": "https://www.youtube.com/results?search_query=GKD+Pixel+1+review"
+    },
+    "sources": ["https://gkdpixel.com/pixel/"]
+  },
+  {
+    "id": "gkd-pixel-2-red",
+    "name": "GKD Pixel 2",
+    "brand": "GKD",
+    "colorway": "Roja",
+    "condition": "Excelente estado",
+    "priceMxn": 1500,
+    "quickSaleFloorMxn": 1150,
+    "availability": "Disponible",
+    "tier": "Micro mejorada",
+    "image": {
+      "src": "/images/gkd-pixel-v2-red.jpg",
+      "alt": "GKD Pixel 2 roja"
+    },
+    "included": ["Protector de pantalla"],
+    "highlights": [
+      "Pantalla IPS 640x480 de 2.4 pulgadas",
+      "Mas resolucion y bateria que la Pixel 1",
+      "Buena para GB, GBC, GBA, SNES, Genesis y PS1"
+    ],
+    "capabilities": "La consola para traer en una bolsa y sacar cuando quieres una partida corta sin cargar un aparato grande.",
+    "nostalgiaGames": [
+      {
+        "title": "Pokemon Emerald",
+        "system": "Game Boy Advance",
+        "note": "Perfecto para sesiones cortas y nostalgia de GBA."
+      },
+      {
+        "title": "Super Mario World",
+        "system": "SNES",
+        "note": "El clasico que todos reconocen en segundos."
+      },
+      {
+        "title": "Street Fighter Alpha 3",
+        "system": "PlayStation",
+        "note": "Retas rapidas con look noventero."
+      }
+    ],
+    "specs": {
+      "screen": "2.4\" IPS, 640x480",
+      "chipset": "Rockchip RK3326S",
+      "ram": "1 GB",
+      "storage": "microSD",
+      "battery": "1800 mAh",
+      "os": "Linux"
+    },
+    "review": {
+      "label": "Review de GKD Pixel 2",
+      "url": "https://www.youtube.com/results?search_query=GKD+Pixel+2+review"
+    },
+    "sources": ["https://gkdpixel.com/"]
+  },
+  {
+    "id": "gkd-pixel-2-blue-gold",
+    "name": "GKD Pixel 2",
+    "brand": "GKD",
+    "colorway": "Azul con botones metalicos dorados",
+    "condition": "Excelente estado",
+    "priceMxn": 1700,
+    "quickSaleFloorMxn": 1400,
+    "availability": "Disponible",
+    "tier": "Micro custom",
+    "image": {
+      "src": "/images/gkd-pixel-v2-blue.png",
+      "alt": "GKD Pixel 2 azul con botones dorados"
+    },
+    "included": ["Botones metalicos dorados", "Shell TPU"],
+    "highlights": [
+      "Version custom con botones metalicos",
+      "Pantalla IPS 640x480 de 2.4 pulgadas",
+      "Buena para catalogos portatiles y arcades clasicos"
+    ],
+    "capabilities": "Una Pixel 2 con mas personalidad: misma base compacta, pero con acabado mas llamativo por los botones dorados.",
+    "nostalgiaGames": [
+      {
+        "title": "Mega Man Battle Network",
+        "system": "Game Boy Advance",
+        "note": "Muy de la epoca en que el GBA era la consola de mochila."
+      },
+      {
+        "title": "Sonic the Hedgehog 2",
+        "system": "Genesis",
+        "note": "Rapido, brillante y facil de jugar en ratos libres."
+      },
+      {
+        "title": "Ridge Racer Type 4",
+        "system": "PlayStation",
+        "note": "Estetica noventera pura, menus incluidos."
+      }
+    ],
+    "specs": {
+      "screen": "2.4\" IPS, 640x480",
+      "chipset": "Rockchip RK3326S",
+      "ram": "1 GB",
+      "storage": "microSD",
+      "battery": "1800 mAh",
+      "os": "Linux"
+    },
+    "review": {
+      "label": "Review de GKD Pixel 2",
+      "url": "https://www.youtube.com/results?search_query=GKD+Pixel+2+review"
+    },
+    "sources": ["https://gkdpixel.com/"]
+  },
+  {
+    "id": "magicx-mini-zero-28",
+    "name": "MagicX Mini Zero 28",
+    "brand": "MagicX",
+    "colorway": "Atomic purple",
+    "condition": "Excelente estado",
+    "priceMxn": 1000,
+    "quickSaleFloorMxn": 850,
+    "availability": "Disponible",
+    "tier": "Horizontal mini",
+    "image": {
+      "src": "/images/magicx-mini-zero-28.jpg",
+      "alt": "MagicX Mini Zero 28"
+    },
+    "included": ["Protector de pantalla", "Case impreso en 3D"],
+    "highlights": [
+      "Pantalla IPS 4:3 de 2.8 pulgadas",
+      "Android compacto con dos sticks",
+      "Buena para GBA, SNES, Genesis, PS1 y algunos juegos 3D ligeros"
+    ],
+    "capabilities": "Para quien quiere algo barato, pequeno y horizontal, con sticks para probar juegos 3D sin irse a una consola grande.",
+    "nostalgiaGames": [
+      {
+        "title": "Tony Hawk's Pro Skater 2",
+        "system": "PlayStation",
+        "note": "Soundtrack, combos y tardes enteras intentando el mismo objetivo."
+      },
+      {
+        "title": "Advance Wars",
+        "system": "Game Boy Advance",
+        "note": "Estrategia portatil de partidas eternas."
+      },
+      {
+        "title": "Contra III",
+        "system": "SNES",
+        "note": "Dificil como antes, ideal para retar la paciencia."
+      }
+    ],
+    "specs": {
+      "screen": "2.8\" IPS, 640x480",
+      "chipset": "Allwinner A133P",
+      "ram": "2 GB DDR4",
+      "storage": "microSD",
+      "battery": "2900 mAh",
+      "os": "Android / Dawn Launcher"
+    },
+    "review": {
+      "label": "Review de MagicX Mini Zero 28",
+      "url": "https://www.youtube.com/results?search_query=MagicX+Mini+Zero+28+review"
+    },
+    "sources": ["https://shop.magicx.team/products/magicx-mini-28"]
+  },
+  {
+    "id": "anbernic-rg353v",
+    "name": "Anbernic RG353V",
+    "brand": "Anbernic",
+    "colorway": "Atomic purple",
+    "condition": "Excelente estado",
+    "priceMxn": 1300,
+    "quickSaleFloorMxn": 1000,
+    "availability": "Disponible",
+    "tier": "Vertical con sticks",
+    "image": {
+      "src": "/images/anbernic-rg353v.jpg",
+      "alt": "Anbernic RG353V atomic purple"
+    },
+    "included": ["Consola en color atomic purple"],
+    "highlights": [
+      "Pantalla IPS 3.5 pulgadas 4:3",
+      "Dual boot Android 11 y Linux",
+      "Controles completos con doble stick analogico"
+    ],
+    "capabilities": "Tiene forma tipo Game Boy pero con sticks, asi que cubre muy bien clasicos portatiles y tambien juegos 3D ligeros de PS1/N64.",
+    "nostalgiaGames": [
+      {
+        "title": "The Legend of Zelda: Ocarina of Time",
+        "system": "Nintendo 64",
+        "note": "El tipo de aventura que muchos descubrimos entre rumores y guias impresas."
+      },
+      {
+        "title": "Chrono Trigger",
+        "system": "SNES",
+        "note": "RPG clasico para jugar sin prisa."
+      },
+      {
+        "title": "Castlevania: Symphony of the Night",
+        "system": "PlayStation",
+        "note": "Uno de los mejores ejemplos de juego que sigue sintiendose moderno."
+      }
+    ],
+    "specs": {
+      "screen": "3.5\" IPS, 640x480",
+      "chipset": "RK3566 quad-core Cortex-A55",
+      "ram": "2 GB LPDDR4",
+      "storage": "32 GB eMMC + microSD",
+      "battery": "3200 mAh",
+      "os": "Android 11 + Linux"
+    },
+    "review": {
+      "label": "Review de Anbernic RG353V",
+      "url": "https://www.youtube.com/results?search_query=Anbernic+RG353V+review"
+    },
+    "sources": ["https://anbernic.com/products/rg353v-rg353vs"]
+  }
+]
